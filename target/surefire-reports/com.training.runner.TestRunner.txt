@@ -1,0 +1,14 @@
+-------------------------------------------------------------------------------
+Test set: com.training.runner.TestRunner
+-------------------------------------------------------------------------------
+Tests run: 2, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 30.23 s <<< FAILURE! -- in com.training.runner.TestRunner
+com.training.runner.TestRunner.runScenario["Invalid login should FAIL (intentional for rerun demo)", "The Internet App - Login demo"](2) -- Time elapsed: 12.33 s <<< FAILURE!
+java.lang.AssertionError: 
+Expected to contain: [Your password is invalid!!] but actual was: [Your password is invalid!
+×] expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertTrue(Assert.java:57)
+	at com.training.steps.LoginSteps.verify_message(LoginSteps.java:51)
+	at ✽.I should see message containing "Your password is invalid!!"(file:///C:/Users/siva.harshitha/Desktop/Training/cucumber-AdvancedReporting-Project/src/test/resources/features/internet_login.feature:14)
+
